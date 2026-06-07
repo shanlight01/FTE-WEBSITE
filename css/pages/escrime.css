@@ -1,0 +1,18 @@
+/* FTE — Escrime Page */
+.weapon-showcase { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: center; margin-bottom: var(--space-4xl); }
+.weapon-showcase.reverse { direction: rtl; }
+.weapon-showcase.reverse > * { direction: ltr; }
+.weapon-visual { border-radius: var(--radius-lg); overflow: hidden; position: relative; }
+.weapon-visual img { width: 100%; height: 350px; object-fit: cover; }
+.weapon-visual .weapon-badge { position: absolute; top: var(--space-md); left: var(--space-md); }
+.weapon-details { padding: var(--space-md) 0; }
+.weapon-details h3 { font-size: var(--fs-h2); margin-bottom: var(--space-md); }
+.weapon-surface { display: inline-block; padding: var(--space-sm) var(--space-md); background: rgba(212,175,55,0.1); color: var(--guard-gold); border-radius: var(--radius-md); font-size: var(--fs-small); font-weight: var(--fw-semibold); margin-bottom: var(--space-md); }
+.weapon-rules { list-style: none; margin-top: var(--space-lg); }
+.weapon-rules li { display: flex; align-items: flex-start; gap: var(--space-sm); padding: var(--space-sm) 0; font-size: var(--fs-small); color: var(--text-secondary); }
+.weapon-rules li::before { content: '→'; color: var(--guard-gold); font-weight: bold; flex-shrink: 0; }
+.benefits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl); }
+.benefit-card { text-align: center; padding: var(--space-xl); background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); transition: all var(--transition-base); }
+.benefit-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.benefit-icon { width: 56px; height: 56px; margin: 0 auto var(--space-md); display: flex; align-items: center; justify-content: center; background: rgba(212,175,55,0.1); color: var(--guard-gold); border-radius: var(--radius-full); }
+@media (max-width: 768px) { .weapon-showcase, .weapon-showcase.reverse { grid-template-columns: 1fr; direction: ltr; } .benefits-grid { grid-template-columns: 1fr; } }

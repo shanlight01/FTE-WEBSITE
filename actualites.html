@@ -1,0 +1,288 @@
+﻿<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Actualités, communiqués officiels et galerie photos de la Fédération Togolaise d'Escrime.">
+  <title>Actualités — FTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/pages.css">
+</head>
+
+<body>
+  <div class="togo-bar"></div>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container"><a href="index.html" class="nav-logo">
+        <div class="nav-logo-text"><strong>FTE</strong><span class="full-name">Fédération Togolaise d'Escrime</span>
+        </div>
+      </a>
+      <div class="nav-links" id="nav-links"><a href="index.html">Accueil</a><a href="federation.html">La
+          Fédération</a><a href="escrime.html">L'Escrime</a><a href="ligues-clubs.html">Ligues & Clubs</a><a
+          href="equipes-nationales.html">Équipes</a><a href="competitions.html">Compétitions</a><a
+          href="formation.html">Formation</a><a href="actualites.html" class="active">Actualités</a><a href="galeries.html">Galeries</a><a
+          href="contact.html">Contact</a></div><button class="theme-toggle hide-mobile" id="theme-toggle"
+        aria-label="Mode sombre"><i data-lucide="moon" width="20" height="20"></i></button><button class="nav-hamburger"
+        id="nav-hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-mobile-overlay" id="nav-mobile-overlay">
+    <div class="nav-links-mobile"><a href="index.html">Accueil</a><a href="federation.html">La Fédération</a><a
+        href="escrime.html">L'Escrime</a><a href="ligues-clubs.html">Ligues & Clubs</a><a
+        href="equipes-nationales.html">Équipes</a><a href="competitions.html">Compétitions</a><a
+        href="formation.html">Formation</a><a href="actualites.html" class="active">Actualités</a><a href="galeries.html">Galeries</a><a
+        href="contact.html">Contact</a><button class="theme-toggle" id="theme-toggle-mobile" style="margin-top:1rem;"><i
+          data-lucide="moon" width="24" height="24"></i></button></div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="hero-label" style="animation:none;opacity:1;"><span>Restez informés</span></span>
+        <h1 class="hero-title" style="animation:none;opacity:1;">Actua<span>lités</span></h1>
+        <p class="hero-subtitle" style="animation:none;opacity:1;">Communiqués officiels, compte-rendus de compétitions
+          et vie de la fédération.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section class="section" id="articles">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Dernières nouvelles</span>
+        <h2 class="section-title">Articles <span>récents</span></h2>
+      </div>
+      <div class="articles-grid stagger">
+        <!-- Article 1 -->
+        <article class="article-card reveal" id="article-1">
+          <div class="article-img-wrapper">
+            <img src="assets/images/galerie/athletes-2.jpg" alt="Challenge interscolaire" loading="lazy">
+            <span class="card-date"
+              style="position:absolute;bottom:var(--space-sm);left:var(--space-sm);background:var(--guard-gold);color:var(--mask-black);padding:0.3rem 0.6rem;border-radius:var(--radius-sm);font-size:var(--fs-xs);font-weight:700;">Mars
+              2026</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span><i data-lucide="tag" width="12" height="12" style="display:inline;vertical-align:middle;"></i>
+                Formation</span>
+              <span><i data-lucide="clock" width="12" height="12" style="display:inline;vertical-align:middle;"></i> 3
+                min</span>
+            </div>
+            <h3 class="card-title">3e Challenge Interscolaire : un succès retentissant</h3>
+            <p class="card-text">Le 3e Challenge interscolaire d'escrime a réuni 11 établissements et 111 jeunes
+              escrimeurs à Adidogomé. Un événement qui confirme l'ancrage de l'escrime dans le système éducatif togolais
+              et la vision de développement par la base de la FTE.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-md);">
+              <a href="#" class="btn btn-sm btn-outline">Lire la suite</a>
+              <button class="share-btn-fb"
+                onclick="shareOnFacebook('3e Challenge Interscolaire : un succès retentissant')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+                Partager
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="article-card reveal" id="article-2">
+          <div class="article-img-wrapper">
+            <img src="assets/images/galerie/cotonou.jpg" alt="Compétition de Dakar" loading="lazy">
+            <span class="card-date"
+              style="position:absolute;bottom:var(--space-sm);left:var(--space-sm);background:var(--guard-gold);color:var(--mask-black);padding:0.3rem 0.6rem;border-radius:var(--radius-sm);font-size:var(--fs-xs);font-weight:700;">Fév
+              2026</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span><i data-lucide="tag" width="12" height="12" style="display:inline;vertical-align:middle;"></i>
+                Compétitions</span>
+              <span><i data-lucide="clock" width="12" height="12" style="display:inline;vertical-align:middle;"></i> 4
+                min</span>
+            </div>
+            <h3 class="card-title">Dakar 2026 : le Togo brille avec 3 médailles de bronze</h3>
+            <p class="card-text">La délégation togolaise s'est distinguée aux championnats continentaux de Dakar en
+              décrochant trois médailles de bronze dans les catégories juniors sabre, épée et fleuret. Une performance
+              qui confirme la progression constante de l'escrime togolaise.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-md);">
+              <a href="#" class="btn btn-sm btn-outline">Lire la suite</a>
+              <button class="share-btn-fb"
+                onclick="shareOnFacebook('Dakar 2026 : le Togo brille avec 3 médailles de bronze')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+                Partager
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="article-card reveal" id="article-3">
+          <div class="article-img-wrapper">
+            <img src="assets/images/galerie/podium-equipe.jpg" alt="Bilan saison" loading="lazy">
+            <span class="card-date"
+              style="position:absolute;bottom:var(--space-sm);left:var(--space-sm);background:var(--guard-gold);color:var(--mask-black);padding:0.3rem 0.6rem;border-radius:var(--radius-sm);font-size:var(--fs-xs);font-weight:700;">Jan
+              2026</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span><i data-lucide="tag" width="12" height="12" style="display:inline;vertical-align:middle;"></i>
+                Fédération</span>
+              <span><i data-lucide="clock" width="12" height="12" style="display:inline;vertical-align:middle;"></i> 5
+                min</span>
+            </div>
+            <h3 class="card-title">Bilan 2025 : une saison historique pour la FTE</h3>
+            <p class="card-text">Avec 9 médailles continentales, l'expansion à 6 ligues et 12 clubs, et le succès des
+              programmes scolaires, la saison 2025 restera gravée dans l'histoire de l'escrime togolaise comme une année
+              charnière.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-md);">
+              <a href="#" class="btn btn-sm btn-outline">Lire la suite</a>
+              <button class="share-btn-fb" onclick="shareOnFacebook('Bilan 2025 : une saison historique pour la FTE')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+                Partager
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="article-card reveal" id="article-4">
+          <div class="article-img-wrapper">
+            <img src="assets/images/galerie/accra-2023.webp" alt="Réélection bureau" loading="lazy">
+            <span class="card-date"
+              style="position:absolute;bottom:var(--space-sm);left:var(--space-sm);background:var(--guard-gold);color:var(--mask-black);padding:0.3rem 0.6rem;border-radius:var(--radius-sm);font-size:var(--fs-xs);font-weight:700;">Sept
+              2024</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span><i data-lucide="tag" width="12" height="12" style="display:inline;vertical-align:middle;"></i>
+                Officiel</span>
+              <span><i data-lucide="clock" width="12" height="12" style="display:inline;vertical-align:middle;"></i> 3
+                min</span>
+            </div>
+            <h3 class="card-title">Me Victor Katema Lamega réélu président de la FTE</h3>
+            <p class="card-text">L'Assemblée Générale de septembre 2024 a reconduit Me Victor Katema Lamega à la tête de
+              la Fédération Togolaise d'Escrime, confirmant la confiance des licenciés dans son leadership.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:var(--space-md);">
+              <a href="#" class="btn btn-sm btn-outline">Lire la suite</a>
+              <button class="share-btn-fb"
+                onclick="shareOnFacebook('Me Victor Katema Lamega réélu président de la FTE')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+                Partager
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE PHOTOS -->
+  <section class="section section-alt" id="galerie">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">En images</span>
+        <h2 class="section-title">Galerie <span>photos</span></h2>
+        <p class="section-subtitle centered">Compétitions, entraînements et vie de la fédération en images.</p>
+      </div>
+      <div class="gallery-grid stagger">
+        <div class="gallery-item reveal" style="position:relative;">
+          <img src="assets/images/galerie/accra-2023.webp" alt="Président FTE à Accra" loading="lazy">
+          <div
+            style="position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.7);color:white;padding:5px;font-size:12px;">
+            Cadet & Junior Africa 2023, Accra</div>
+        </div>
+        <div class="gallery-item reveal" style="position:relative;">
+          <img src="assets/images/galerie/luanda-2025.jpg" alt="Équipe Togo à Luanda" loading="lazy">
+          <div
+            style="position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.7);color:white;padding:5px;font-size:12px;">
+            Luanda 2025</div>
+        </div>
+        <div class="gallery-item reveal" style="position:relative;">
+          <img src="assets/images/galerie/podium-benin.jpg" alt="Podium au Bénin" loading="lazy">
+          <div
+            style="position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.7);color:white;padding:5px;font-size:12px;">
+            Podium - FBE</div>
+        </div>
+        <div class="gallery-item reveal" style="position:relative;">
+          <img src="assets/images/galerie/cotonou.jpg" alt="Open Escrime Cotonou" loading="lazy">
+          <div
+            style="position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.7);color:white;padding:5px;font-size:12px;">
+            Open Escrime Cotonou</div>
+        </div>
+        <div class="gallery-item reveal"><img src="assets/images/galerie/equipe-groupe.jpg" alt="Équipe togolaise"
+            loading="lazy"></div>
+        <div class="gallery-item reveal"><img src="assets/images/galerie/equipe-president.webp"
+            alt="L'équipe avec le président" loading="lazy"></div>
+        <div class="gallery-item reveal"><img src="assets/images/galerie/coaching.webp" alt="Coaching" loading="lazy">
+        </div>
+        <div class="gallery-item reveal"><img src="assets/images/galerie/athletes-1.jpg" alt="Athlètes dans les gradins"
+            loading="lazy"></div>
+        <div class="gallery-item reveal"><img src="assets/images/galerie/podium-equipe.jpg" alt="Podium équipe"
+            loading="lazy"></div>
+      </div>
+      <p style="text-align:center;margin-top:var(--space-xl);font-size:var(--fs-small);color:var(--text-muted);">Plus de
+        photos seront ajoutées par les administrateurs.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="togo-bar"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:var(--space-sm);">
+            <div class="nav-logo-text" style="color:#FFF;"><strong style="font-size:1.5rem;">FTE</strong><span
+                class="full-name" style="color:rgba(255,255,255,0.6);">Fédération Togolaise d'Escrime</span></div>
+          </div>
+          <p>Fondée en 2008, la FTE régit l'escrime au Togo.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <div class="footer-links"><a href="index.html">Accueil</a><a href="federation.html">La Fédération</a><a
+              href="escrime.html">L'Escrime</a><a href="competitions.html">Compétitions</a></div>
+        </div>
+        <div>
+          <h4 class="footer-title">Ressources</h4>
+          <div class="footer-links"><a href="formation.html">Formation</a><a href="actualites.html">Actualités</a><a href="galeries.html">Galeries</a><a
+              href="contact.html">Contact</a></div>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <div class="footer-contact-item"><i data-lucide="map-pin" width="16" height="16"></i><span>Tokoin-Hôpital,
+              Lomé</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 FTE. Tous droits réservés.</span>
+        <div class="footer-socials"><a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg></a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

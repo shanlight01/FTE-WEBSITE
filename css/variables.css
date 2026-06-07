@@ -1,0 +1,143 @@
+/* ============================================
+   FTE — Design Tokens
+   Fédération Togolaise d'Escrime
+   ============================================ */
+
+:root {
+  /* ── Couleurs Escrime (Prioritaires) ────────── */
+  --steel:          #B0BEC5;    /* Acier des lames */
+  --steel-light:    #CFD8DC;    /* Acier clair */
+  --steel-dark:     #78909C;    /* Acier foncé */
+  --blade-silver:   #E8EDF1;    /* Reflet de lame */
+  --mask-black:     #1A1A2E;    /* Noir du masque */
+  --mask-deep:      #0D0D1A;    /* Noir profond */
+  --guard-gold:     #D4AF37;    /* Or de la garde / médailles */
+  --guard-gold-light: #F0D878; /* Or clair */
+  --fencing-white:  #F8F9FA;    /* Blanc de la tenue */
+
+  /* ── Couleurs Drapeau Togo (Secondaires) ────── */
+  --togo-green:     #006A4E;
+  --togo-green-light: #00875F;
+  --togo-green-dark: #004D38;
+  --togo-yellow:    #FFD100;
+  --togo-yellow-light: #FFE04D;
+  --togo-red:       #D21034;
+  --togo-red-light: #E8344F;
+
+  /* ── Couleurs Fonctionnelles ────────────────── */
+  --bg-primary:     #FFFFFF;
+  --bg-secondary:   #F5F5F7;
+  --bg-dark:        #0A0A14;
+  --bg-card:        #FFFFFF;
+  --bg-card-hover:  #F8F9FA;
+
+  --text-primary:   #1A1A2E;
+  --text-secondary: #555770;
+  --text-muted:     #8E8EA0;
+  --text-on-dark:   #F0F0F5;
+  --text-on-accent: #FFFFFF;
+
+  --border-color:   #E0E0E8;
+  --border-light:   #F0F0F5;
+
+  /* ── Gradients ─────────────────────────────── */
+  --gradient-hero:      linear-gradient(135deg, var(--mask-deep) 0%, #0D1B2A 50%, var(--mask-black) 100%);
+  --gradient-gold:      linear-gradient(135deg, var(--guard-gold) 0%, var(--guard-gold-light) 100%);
+  --gradient-steel:     linear-gradient(135deg, var(--steel) 0%, var(--blade-silver) 100%);
+  --gradient-togo:      linear-gradient(135deg, var(--togo-green) 0%, var(--togo-yellow) 50%, var(--togo-red) 100%);
+  --gradient-overlay:   linear-gradient(to bottom, rgba(10,10,20,0.7) 0%, rgba(10,10,20,0.4) 40%, rgba(10,10,20,0.8) 100%);
+  --gradient-card:      linear-gradient(145deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.6) 100%);
+
+  /* ── Typographie ───────────────────────────── */
+  --font-heading:   'Montserrat', sans-serif;
+  --font-body:      'Inter', sans-serif;
+
+  --fs-display:     clamp(2.5rem, 5vw, 4.5rem);
+  --fs-h1:          clamp(2rem, 4vw, 3.5rem);
+  --fs-h2:          clamp(1.75rem, 3vw, 2.5rem);
+  --fs-h3:          clamp(1.25rem, 2vw, 1.75rem);
+  --fs-h4:          clamp(1.1rem, 1.5vw, 1.35rem);
+  --fs-body:        1rem;
+  --fs-body-lg:     1.125rem;
+  --fs-small:       0.875rem;
+  --fs-xs:          0.75rem;
+
+  --fw-regular:     400;
+  --fw-medium:      500;
+  --fw-semibold:    600;
+  --fw-bold:        700;
+  --fw-extrabold:   800;
+
+  --lh-tight:       1.2;
+  --lh-normal:      1.6;
+  --lh-relaxed:     1.8;
+
+  /* ── Espacement ────────────────────────────── */
+  --space-xs:       0.25rem;
+  --space-sm:       0.5rem;
+  --space-md:       1rem;
+  --space-lg:       1.5rem;
+  --space-xl:       2rem;
+  --space-2xl:      3rem;
+  --space-3xl:      4rem;
+  --space-4xl:      6rem;
+  --space-5xl:      8rem;
+
+  /* ── Bordures & Ombres ─────────────────────── */
+  --radius-sm:      0.375rem;
+  --radius-md:      0.75rem;
+  --radius-lg:      1rem;
+  --radius-xl:      1.5rem;
+  --radius-full:    9999px;
+
+  --shadow-sm:      0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md:      0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg:      0 8px 30px rgba(0,0,0,0.12);
+  --shadow-xl:      0 16px 50px rgba(0,0,0,0.15);
+  --shadow-glow:    0 0 30px rgba(212,175,55,0.3);
+  --shadow-card:    0 2px 16px rgba(0,0,0,0.06);
+
+  /* ── Transitions ───────────────────────────── */
+  --transition-fast:    0.15s ease;
+  --transition-base:    0.3s ease;
+  --transition-slow:    0.5s ease;
+  --transition-spring:  0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-index ───────────────────────────────── */
+  --z-dropdown:     100;
+  --z-sticky:       200;
+  --z-navbar:       300;
+  --z-overlay:      400;
+  --z-modal:        500;
+
+  /* ── Container ─────────────────────────────── */
+  --container-max:  1200px;
+  --container-wide: 1400px;
+  --container-narrow: 800px;
+  --gutter:         clamp(1rem, 3vw, 2rem);
+}
+
+/* ============================================
+   MODE SOMBRE
+   ============================================ */
+[data-theme="dark"] {
+  --bg-primary:     #0A0A14;
+  --bg-secondary:   #12121E;
+  --bg-card:        #1A1A2E;
+  --bg-card-hover:  #22223A;
+
+  --text-primary:   #F0F0F5;
+  --text-secondary: #A0A0B8;
+  --text-muted:     #6E6E88;
+
+  --border-color:   #2A2A40;
+  --border-light:   #1E1E32;
+
+  --shadow-sm:      0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md:      0 4px 12px rgba(0,0,0,0.4);
+  --shadow-lg:      0 8px 30px rgba(0,0,0,0.5);
+  --shadow-xl:      0 16px 50px rgba(0,0,0,0.6);
+  --shadow-card:    0 2px 16px rgba(0,0,0,0.3);
+
+  --gradient-card:  linear-gradient(145deg, rgba(26,26,46,0.9) 0%, rgba(26,26,46,0.6) 100%);
+}

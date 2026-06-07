@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez les trois armes de l'escrime : l'Épée, le Fleuret et le Sabre. Règles, surfaces valables et caractéristiques de chaque discipline.">
+  <title>L'Escrime — FTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages/escrime.css">
+</head>
+<body>
+  <div class="togo-bar"></div>
+  <nav class="navbar scrolled" id="navbar"><div class="container"><a href="index.html" class="nav-logo"><div class="nav-logo-text"><strong>FTE</strong><span class="full-name">Fédération Togolaise d'Escrime</span></div></a><div class="nav-links" id="nav-links"><a href="index.html">Accueil</a><a href="federation.html">La Fédération</a><a href="escrime.html" class="active">L'Escrime</a><a href="ligues-clubs.html">Ligues & Clubs</a><a href="equipes-nationales.html">Équipes</a><a href="competitions.html">Compétitions</a><a href="formation.html">Formation</a><a href="actualites.html">Actualités</a><a href="galeries.html">Galeries</a><a href="contact.html">Contact</a></div><button class="theme-toggle hide-mobile" id="theme-toggle" aria-label="Mode sombre"><i data-lucide="moon" width="20" height="20"></i></button><button class="nav-hamburger" id="nav-hamburger" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+  <div class="nav-mobile-overlay" id="nav-mobile-overlay"><div class="nav-links-mobile"><a href="index.html">Accueil</a><a href="federation.html">La Fédération</a><a href="escrime.html" class="active">L'Escrime</a><a href="ligues-clubs.html">Ligues & Clubs</a><a href="equipes-nationales.html">Équipes</a><a href="competitions.html">Compétitions</a><a href="formation.html">Formation</a><a href="actualites.html">Actualités</a><a href="galeries.html">Galeries</a><a href="contact.html">Contact</a><button class="theme-toggle" id="theme-toggle-mobile" style="margin-top:1rem;"><i data-lucide="moon" width="24" height="24"></i></button></div></div>
+
+  <section class="page-hero">
+    <div class="container"><div class="page-hero-content">
+      <span class="hero-label" style="animation:none;opacity:1;"><span>Discipline Olympique</span></span>
+      <h1 class="hero-title" style="animation:none;opacity:1;">L'Art de <span>l'Escrime</span></h1>
+      <p class="hero-subtitle" style="animation:none;opacity:1;">Trois armes, trois philosophies de combat, un seul art noble pratiqué depuis des siècles.</p>
+    </div></div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">L'escrime en bref</span>
+        <h2 class="section-title">Un sport de <span>précision et d'esprit</span></h2>
+        <p class="section-subtitle centered">L'escrime est un sport de combat olympique qui oppose deux adversaires armés d'une arme blanche. Alliant vitesse, stratégie et élégance, l'escrime est souvent appelée « les échecs physiques ».</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉPÉE -->
+  <section class="section section-alt" id="epee">
+    <div class="container">
+      <div class="weapon-showcase reveal">
+        <div class="weapon-visual">
+          <img src="assets/images/three-weapons.png" alt="L'Épée" loading="lazy">
+          <span class="weapon-badge badge badge-gold">⚔️ Arme de duel</span>
+        </div>
+        <div class="weapon-details">
+          <h3>L'Épée</h3>
+          <div class="weapon-surface">Surface valable : tout le corps</div>
+          <p>L'épée est l'arme la plus proche du duel classique. Arme d'estoc uniquement, elle est la plus lourde des trois armes (770g max). C'est la discipline la plus pratiquée au monde.</p>
+          <ul class="weapon-rules">
+            <li>Touche par la pointe uniquement (estoc)</li>
+            <li>Tout le corps est surface valable, y compris le masque et les chaussures</li>
+            <li>Pas de convention : le premier qui touche marque</li>
+            <li>En cas de touches simultanées, les deux tireurs marquent</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEURET -->
+  <section class="section" id="fleuret">
+    <div class="container">
+      <div class="weapon-showcase reverse reveal">
+        <div class="weapon-details">
+          <h3>Le Fleuret</h3>
+          <div class="weapon-surface">Surface valable : le tronc</div>
+          <p>Le fleuret est l'arme d'apprentissage par excellence. Plus léger que l'épée (500g max), il obéit à des règles de convention (priorité à l'attaque).</p>
+          <ul class="weapon-rules">
+            <li>Touche par la pointe uniquement (estoc)</li>
+            <li>Seul le tronc est surface valable (pas la tête, ni les bras, ni les jambes)</li>
+            <li>Convention : priorité à l'attaque initiale</li>
+            <li>Arme idéale pour apprendre les fondamentaux</li>
+          </ul>
+        </div>
+        <div class="weapon-visual">
+          <img src="assets/images/hero-fencer.png" alt="Le Fleuret" loading="lazy">
+          <span class="weapon-badge badge badge-green">🤺 Arme de convention</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SABRE -->
+  <section class="section section-alt" id="sabre">
+    <div class="container">
+      <div class="weapon-showcase reveal">
+        <div class="weapon-visual">
+          <img src="assets/images/formation-youth.png" alt="Le Sabre" loading="lazy">
+          <span class="weapon-badge badge badge-red">⚡ Taille et estoc</span>
+        </div>
+        <div class="weapon-details">
+          <h3>Le Sabre</h3>
+          <div class="weapon-surface">Surface valable : au-dessus de la taille</div>
+          <p>Le sabre est l'arme la plus rapide et la plus spectaculaire. On peut toucher avec le tranchant, le dos et la pointe de la lame. C'est la spécialité de notre star <strong>Arouna Ilan Tchaa</strong> (8e mondial cadet).</p>
+          <ul class="weapon-rules">
+            <li>Touche par le tranchant, le dos de la lame et la pointe</li>
+            <li>Surface valable : au-dessus de la taille (tronc, bras, tête)</li>
+            <li>Convention : priorité à l'attaque initiale</li>
+            <li>Arme la plus dynamique et explosive en compétition</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIENFAITS -->
+  <section class="section" id="bienfaits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pour tous</span>
+        <h2 class="section-title">Pourquoi <span>pratiquer l'escrime ?</span></h2>
+      </div>
+      <div class="benefits-grid stagger">
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i data-lucide="zap" width="24" height="24"></i></div>
+          <h4 style="margin-bottom: var(--space-sm);">Condition physique</h4>
+          <p class="card-text">Développe la vitesse, la coordination, la souplesse et l'endurance.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i data-lucide="brain" width="24" height="24"></i></div>
+          <h4 style="margin-bottom: var(--space-sm);">Intelligence tactique</h4>
+          <p class="card-text">Aiguise la réflexion stratégique, l'anticipation et la prise de décision rapide.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i data-lucide="heart" width="24" height="24"></i></div>
+          <h4 style="margin-bottom: var(--space-sm);">Valeurs nobles</h4>
+          <p class="card-text">Enseigne le respect, la discipline, le fair-play et la maîtrise de soi.</p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: var(--space-2xl);">
+        <a href="ligues-clubs.html" class="btn btn-primary">Trouver un club <i data-lucide="arrow-right" width="16" height="16"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer"><div class="togo-bar"></div><div class="container"><div class="footer-grid"><div class="footer-brand"><div class="nav-logo" style="margin-bottom:var(--space-sm);"><div class="nav-logo-text" style="color:#FFF;"><strong style="font-size:1.5rem;">FTE</strong><span class="full-name" style="color:rgba(255,255,255,0.6);">Fédération Togolaise d'Escrime</span></div></div><p>Fondée en 2008, la FTE est l'organisme national régissant l'escrime au Togo.</p></div><div><h4 class="footer-title">Navigation</h4><div class="footer-links"><a href="index.html">Accueil</a><a href="federation.html">La Fédération</a><a href="escrime.html">L'Escrime</a><a href="ligues-clubs.html">Ligues & Clubs</a><a href="equipes-nationales.html">Équipes</a><a href="competitions.html">Compétitions</a></div></div><div><h4 class="footer-title">Ressources</h4><div class="footer-links"><a href="formation.html">Formation</a><a href="actualites.html">Actualités</a><a href="galeries.html">Galeries</a><a href="contact.html">Contact</a></div></div><div><h4 class="footer-title">Contact</h4><div class="footer-contact-item"><i data-lucide="map-pin" width="16" height="16"></i><span>Tokoin-Hôpital, Lomé</span></div><div class="footer-contact-item"><i data-lucide="mail" width="16" height="16"></i><span>contact@fte-escrime.tg</span></div></div></div><div class="footer-bottom"><span>&copy; 2026 FTE. Tous droits réservés.</span><div class="footer-socials"><a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="#" aria-label="Instagram"><i data-lucide="instagram" width="16" height="16"></i></a></div></div></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
